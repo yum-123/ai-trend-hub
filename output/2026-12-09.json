@@ -1,0 +1,845 @@
+{
+  "date": "2026-12-09",
+  "keywords": [
+    "AI",
+    "AIエージェント",
+    "LLM",
+    "個人開発",
+    "claude code",
+    "open ai",
+    "cursor",
+    "open claw"
+  ],
+  "articles": [
+    {
+      "title": "〖AI News まとめ〗生成AI ニュースレポート — 2026-12-09",
+      "url": "https://qiita.com/aakan/items/91c385326172dde5fc98",
+      "tags": [
+        "man",
+        "ニュース",
+        "AI",
+        "GenAI"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "【microCMS】AIの提案が合わなくて自力で探し当てた国産ヘッドレスCMSが、拍子抜けするほど簡単だった話",
+      "url": "https://qiita.com/Or1bitLAB/items/3cec3a6389bfe83bb1a4",
+      "tags": [
+        "microCMS",
+        "初心者",
+        "個人開発",
+        "HeadlessCMS"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "AI で作った画像が何度頼んでも思いどおりにならず、最初から作り直し…とはおさらば！Google Pics なら直したいところだけ直せた【Google Cloud で業務効率化】",
+      "url": "https://qiita.com/harunatotsuka/items/89da7395494f171ae1db",
+      "tags": [
+        "KDDIアイレット",
+        "GoogleWorkspace",
+        "GoogleSlides",
+        "画像生成",
+        "生成AI"
+      ],
+      "likes": 2,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "Claude Code のコードレビュースキルで効いた2つの改善",
+      "url": "https://qiita.com/kaorikatakura/items/13358129a2b086eb6d9d",
+      "tags": [
+        "ClaudeCode,",
+        "AI",
+        "コードレビュー"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "スマホ向けの幅でもClaudeに検証してもらいたい！Desktop内蔵ブラウザのすゝめ",
+      "url": "https://qiita.com/m_shinada/items/0d1859b80f68e12af8bb",
+      "tags": [
+        "Claude",
+        "ClaudeDesktop",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "学習と推論は何が違うのか？ ～ LLMの正体を知る25日間・7日目 ～",
+      "url": "https://qiita.com/lowgain/items/0e0d6ddf40769578e136",
+      "tags": [
+        "AI",
+        "機械学習",
+        "LLM",
+        "推論",
+        "初心者向け"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "Seedream 5.5（最大10枚参照）とGPT Image 2.6 APIの固定Beta・トークン課金設計比較（2026-12-06）",
+      "url": "https://qiita.com/beatapi/items/9875f5ce82b3afdac7b8",
+      "tags": [
+        "AI",
+        "API",
+        "画像生成",
+        "Seedream",
+        "gpt"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "「あなたは専門家です」は、今も書く意味があるのか",
+      "url": "https://qiita.com/suwa_nobu/items/f11653821f6420d99468",
+      "tags": [
+        "AI",
+        "Claude",
+        "ClaudeCode",
+        "プロンプトエンジニアリング",
+        "生成AI"
+      ],
+      "likes": 3,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "SQL基礎卒業！データ生成からデータ抽出・結合までの実践ガイド",
+      "url": "https://qiita.com/m_nai/items/de5b1fc383a77d960ddc",
+      "tags": [
+        "SQL",
+        "データ分析",
+        "備忘録",
+        "初心者"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "[最新CDGC事情] AIエージェント時代のカタログ管理：新登場「MCP Server スキャナー」でAIツール群を可視化する",
+      "url": "https://qiita.com/AkiYamano/items/eae29ab08c3514aba435",
+      "tags": [
+        "Informatica",
+        "CDGC",
+        "MCP",
+        "AIエージェント",
+        "AdventCalendar2026"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "Muse from MetaのSOUL.mdを試行錯誤してみた 03 ― RPに全振りしてみた話",
+      "url": "https://qiita.com/kaorun-8109/items/dcf14520c82913fa571f",
+      "tags": [
+        "Muse",
+        "AIエージェント",
+        "生成AI",
+        "LLM",
+        "個人開発"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "【論文解説】ロングコンテキストでも高い精度で処理が可能なRecursive Language Models (RLMs)について紹介",
+      "url": "https://qiita.com/akariinc_talent_success/items/c0dc7fc8081f082fedb1",
+      "tags": [
+        "LLM",
+        "論文解説",
+        "生成AI",
+        "AIエージェント",
+        "Python"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "個人AIエージェント「Muse」を自宅インフラの司令塔にした10日間",
+      "url": "https://qiita.com/naritomo08/items/0606f4234ee4fe910ab2",
+      "tags": [
+        "Muse",
+        "AIエージェント"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "【AWS re:Invent】Claude Managed Agents for Amazon Bedrock を整理する。Claude のエージェントを AWS の中で「任せきり」で動かせるようになった",
+      "url": "https://qiita.com/himana_ITman/items/981eeff9e5403cb72c84",
+      "tags": [
+        "AWS",
+        "bedrock",
+        "Claude",
+        "AIエージェント",
+        "reinvent"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "AIの書く文章が嫌いな私はこうやってAIに文章を書かせています",
+      "url": "https://qiita.com/4mdy/items/9f62693198832a703fb8",
+      "tags": [
+        "AIエージェント",
+        "AI活用"
+      ],
+      "likes": 2,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "【ぼっちアドカレ 第9回】IBM Bob V2実践入門②　Agentic Sidebarで、機能まるごとBobに任せる",
+      "url": "https://qiita.com/yanagih/items/47dfb88a03da594ee92a",
+      "tags": [
+        "IBMBob",
+        "AI駆動開発",
+        "生成AI",
+        "アドベントカレンダー",
+        "ハンズオン"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "【AWS re:Invent 2026総括】攻撃は最短87秒、本番化は「推論の外側」で守る----現地レポート全23本で振り返る今年の核心",
+      "url": "https://qiita.com/ReQ_HY/items/8246ff7f2e2388f942db",
+      "tags": [
+        "AWS",
+        "AWSReInvent",
+        "AIエージェント",
+        "Security",
+        "Cloud"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "Microsoft Fabric で製造現場の異常検知から原因調査、納期判断までつなぐ",
+      "url": "https://qiita.com/yangjiayi/items/8a62a4501f4cac4878b1",
+      "tags": [
+        "MicrosoftFabric",
+        "Azure",
+        "Python",
+        "BayesianNetwork",
+        "dataengineering"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "3,130兆トークンが暴くAIの現在地：エージェント79%・単価84%減の衝撃（State of AI, 2026）",
+      "url": "https://qiita.com/yangon/items/d37eab67f2ac5f3e53ec",
+      "tags": [
+        "AI",
+        "LLM",
+        "OpenRouter",
+        "AIAgent",
+        "Python"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "Museから呼び出せるAI調査ツール5選｜無料・有料20候補から、Web検索と出典を実地検証",
+      "url": "https://qiita.com/Mt-yutto/items/850eeed26a99fec85bfc",
+      "tags": [
+        "AI",
+        "LLM",
+        "ChatGPT",
+        "Claude",
+        "AIエージェント"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "外部ライブラリ0・サーバー代0円で「1対1対戦URL」「0KB進行度連動BGM」「行動経済学の中毒ループ」をVanilla JSだけで実装した全設計",
+      "url": "https://qiita.com/mint69/items/9003e26c1f565992de9a",
+      "tags": [
+        "JavaScript",
+        "WebAudioAPI",
+        "cloudflare",
+        "個人開発",
+        "ゲーム開発"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "【ポエム】インディーゲームの投稿サイト・ハッシュタグ・ゲームジャムまとめ",
+      "url": "https://qiita.com/yml024/items/d209f9442c4361535aeb",
+      "tags": [
+        "ゲーム開発",
+        "個人開発",
+        "インディーゲーム",
+        "yml024備忘録",
+        "ポエム"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "Fabric の導入事例、ロードマップ、更新ブログを毎朝自動で集めて 3 言語で届ける Fabric Cases を作りました",
+      "url": "https://qiita.com/yangjiayi/items/e370740dfb4e173fc1ce",
+      "tags": [
+        "MicrosoftFabric",
+        "PowerBI",
+        "Azure",
+        "AzureContainerApps",
+        "TypeScript"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "毎週の修正指示を、URL1本に置き換えてみた｜個人開発したWebサイト校正ツール「fuSen」第二十三話",
+      "url": "https://qiita.com/emptybaba/items/e281d8cc70dcaf212988",
+      "tags": [
+        "Claude",
+        "個人開発",
+        "Web制作",
+        "SaaS"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "【ぼっちアドカレ 第8回】IBM Bob V2実践入門①　Literate Codingで、自然言語のままコードを直してみる",
+      "url": "https://qiita.com/yanagih/items/8c165de9f1bfef62c5c8",
+      "tags": [
+        "IBMBob",
+        "AI駆動開発",
+        "生成AI",
+        "アドベントカレンダー",
+        "ハンズオン"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "AWS の控えに、自宅の Proxmox を 4 つ目の切替先として足した ― 同じ起動スクリプトで、手で起動する 1 台",
+      "url": "https://qiita.com/hayahide23/items/c012be2cb0446ae48060",
+      "tags": [
+        "proxmox",
+        "WordPress",
+        "AWS",
+        "cloudflare",
+        "個人開発"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "ローカルGPU不要で Alibaba HappyWan (HappyHorse)・Seedance 2.5・Wan 3.0 API を Python / MCP / ComfyUI から使う方法",
+      "url": "https://qiita.com/whyasdf112211/items/765c34cd6e03fc958e5d",
+      "tags": [
+        "AI",
+        "Python",
+        "API",
+        "MCP",
+        "comfyui"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "【Claude Code活用】iCloud写真3.7万枚の全件退避・重複整理・SHA-256検証を安全に任せ切った話",
+      "url": "https://qiita.com/hiroomi0910/items/43ba7fe5831f5f117de2",
+      "tags": [
+        "ClaudeCode",
+        "iCloud",
+        "icloudpd",
+        "tips",
+        "synology"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "Cursor Automations による Salesforce 問い合わせの一次トリアージ自動化（一次調査・優先度判断・Backlog 起票）",
+      "url": "https://qiita.com/takafumi-yamamoto/items/4bdc9c2121c2e46addf8",
+      "tags": [
+        "Salesforce",
+        "cursor",
+        "AIエージェント",
+        "MCP",
+        "業務改善"
+      ],
+      "likes": 1,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "Doris 5.0のVariant：レイクでも同じ型・同じSQL",
+      "url": "https://qiita.com/VeloDB_IO/items/b8e4cfcf77944ea60c61",
+      "tags": [
+        "ApacheDoris",
+        "iceberg",
+        "Paimon",
+        "JSON",
+        "データレイク"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "A Regression Fixture for Prompt Changes Ahead of a Video Model Upgrade",
+      "url": "https://qiita.com/wendyxyz733/items/522f1f0e39e32d8877de",
+      "tags": [
+        "AI",
+        "Video",
+        "VideoGeneration",
+        "Workflow"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "競合 YouTube チャンネルの新着ショートを RSS で検知して、文字起こしと画面の文字を毎朝 Markdown に追記する（Python 標準ライブラリのみ）",
+      "url": "https://qiita.com/LinkDigest/items/3bbf5dee1435a9f694ac",
+      "tags": [
+        "Python",
+        "YouTube",
+        "RSS",
+        "文字起こし",
+        "cron"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "ADKのload_skill_from_markdownを試したら、SKILL.mdをフォルダに置かなくても使えた",
+      "url": "https://qiita.com/YuzukiShinohara/items/8bab234016d886dce5c6",
+      "tags": [
+        "GoogleCloud",
+        "ADK",
+        "AgentSkills",
+        "AIエージェント",
+        "Python"
+      ],
+      "likes": 7,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "2026 年に買ってよかったガジェット",
+      "url": "https://qiita.com/FrozenVoice/items/23a04a8ace99a7d2c8c9",
+      "tags": [
+        "ガジェット"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "JetBrains CLionとAirでつくるFortran 2008開発環境 r001 ― AIエージェントを活用した数値シミュレーション開発",
+      "url": "https://qiita.com/rino_yume/items/e629b35f6105c7a5b502",
+      "tags": [
+        "JetBrains",
+        "CLion",
+        "AIR",
+        "Fortran",
+        "AIエージェント"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "AIが「耐量子暗号」の新たな解法を発見、PQCに移行してもWAFは攻撃を防げるのか？",
+      "url": "https://qiita.com/oue4work/items/9ae29a4a9d182fb3c0b5",
+      "tags": [
+        "Security",
+        "pqc",
+        "waf",
+        "opne-appsec"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "AIとソフトウェア開発を学ぶ技術動画10選",
+      "url": "https://qiita.com/masykot582/items/10c948bce2783803c08b",
+      "tags": [
+        "AI",
+        "YouTube"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "Where Can I Find Resume Templates Which Are ATS Compatible?",
+      "url": "https://qiita.com/johny4da/items/26cd920fc67189d69aca",
+      "tags": [
+        "resume-building,",
+        "resume-making,",
+        "Resume"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "Claude Code・Cursor の「AIっぽい文章・紫グラデUI（AI Slop）」をローカル SKILL.md / .mdc で自動抑止する方法",
+      "url": "https://qiita.com/wangbohua2942/items/0dd971b6b90ec3fecdec",
+      "tags": [
+        "ClaudeCode",
+        "cursor",
+        "tailwindcss",
+        "AI",
+        "生成AI"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "【補足・描画編 1】コラッツの木をプログラムで「描く」 — 素朴な配置アルゴリズムから Reingold–Tilford・骨格縮約まで",
+      "url": "https://qiita.com/ctreephile/items/68c76fb3afe1645ae7a7",
+      "tags": [
+        "数学",
+        "コラッツ予想",
+        "AdventCalendar2026"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "MiniMax H3 Lite（海螺 3）動画生成 API の料金実測と実装ガイド：480P $0.01/秒・768P $0.02/秒（公式比 50〜60% 低）",
+      "url": "https://qiita.com/wqtfdmscd/items/bc1a6ec5a45deafd48cc",
+      "tags": [
+        "AI",
+        "API",
+        "Python",
+        "動画生成",
+        "Minimax"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "公式exampleで学ぶQuint入門（状態遷移のモデリングと反例探索）",
+      "url": "https://qiita.com/msalvador/items/b7d1536af3b183adb198",
+      "tags": [
+        "Quint",
+        "形式手法",
+        "モデル検査",
+        "形式仕様",
+        "TLA+"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "Rig 0.47入門、Rust 1.97.0ではcargo addが0.44を選んでしまう",
+      "url": "https://qiita.com/kai_kou/items/89836ff9f10d0dd287f0",
+      "tags": [
+        "Rust",
+        "AIAgent",
+        "LLM"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "【個人開発】Rust + GPUI で爆速DBクライアント「Locus」を作った（100万行を1.5秒で表示）",
+      "url": "https://qiita.com/sao-coding/items/8c3c7f6af337f755ea4f",
+      "tags": [
+        "Rust",
+        "AI",
+        "MCP",
+        "Database",
+        "個人開発"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "GitleaksもTruffleHogも日本のSaaSキーをほぼ検知できないので、完全オフラインのRust製スキャナー「jpleaks」を作った",
+      "url": "https://qiita.com/yune_jp/items/5ba6839837b0687bab08",
+      "tags": [
+        "Security",
+        "gitleaks",
+        "Rust",
+        "DevSecOps",
+        "kintone"
+      ],
+      "likes": 0,
+      "published_at": "2026-12-09",
+      "source": "Qiita"
+    },
+    {
+      "title": "24 のオープンソース AI プラットフォーム：個人・チーム・企業向け",
+      "url": "https://qiita.com/TianqiYuan/items/09bc48a1adecc3ec427a",
+      "tags": [
+        "AI",
+        "AIエージェント",
+        "AI駆動開発",
+        "AIAgent",
+        "OpenSource"
+      ],
+      "likes": 0,
+      "published_at": "2026-11-30",
+      "source": "Qiita"
+    },
+    {
+      "title": "graphifyでコードベースを知識グラフ化して、AIコーディングエージェントに渡す手順【導入ガイド・未検証】",
+      "url": "https://qiita.com/Tomcat-zhou/items/1910a5c978bb67eec61a",
+      "tags": [
+        "`AI`",
+        "`LLM`",
+        "`ClaudeCode`",
+        "`graphify`",
+        "`知識グラフ`"
+      ],
+      "likes": 0,
+      "published_at": "2026-11-02",
+      "source": "Qiita"
+    },
+    {
+      "title": "Oracle AI World 2026 開幕！ 注目発表と講演まとめ",
+      "url": "https://qiita.com/shirok/items/fb1d5dded8654002d2c1",
+      "tags": [
+        "oracle",
+        "AI",
+        "oci",
+        "oraclecloud",
+        "OracleDatabase"
+      ],
+      "likes": 28,
+      "published_at": "2026-10-26",
+      "source": "Qiita"
+    },
+    {
+      "title": "Hermes Agent まとめ — 「使うほど賢くなる常駐エージェント」とそのエコシステム",
+      "url": "https://qiita.com/isihigameKoudai/items/5201874d2f243b552c87",
+      "tags": [
+        "AI",
+        "HermesAgent",
+        "Agent",
+        "HermesDesktop",
+        "NousResearch"
+      ],
+      "likes": 2,
+      "published_at": "2026-10-23",
+      "source": "Qiita"
+    },
+    {
+      "title": "Midnight AI Groove 26-08-10",
+      "url": "https://qiita.com/masykot582/items/112d3ed5810274b60259",
+      "tags": [
+        "Midnight",
+        "AI",
+        "groove",
+        "ChatGPT"
+      ],
+      "likes": 0,
+      "published_at": "2026-08-14",
+      "source": "Qiita"
+    },
+    {
+      "title": "【第2回】OpenCodeでiGPUを遊ばせない: タイトル生成とRAGを分離してdGPUを推論に専念させる",
+      "url": "https://qiita.com/settembre21/items/bdac940ca8135212810f",
+      "tags": [
+        "LLM",
+        "opencode",
+        "rag",
+        "ローカルLLM",
+        "GPU"
+      ],
+      "likes": 1,
+      "published_at": "2026-07-25",
+      "source": "Qiita"
+    },
+    {
+      "title": "Show Us Your Claw! と言われたので Build-a-Claw Tokyo に見せに行った",
+      "url": "https://qiita.com/TT-Resolver/items/2fdd911d33a62158c513",
+      "tags": [
+        "NVIDIA",
+        "イベントレポート",
+        "DGXSpark",
+        "PhysicalAI",
+        "OpenClaw"
+      ],
+      "likes": 2,
+      "published_at": "2026-07-15",
+      "source": "Qiita"
+    },
+    {
+      "title": "AIコーディングエージェントに「記憶」を持たせる claw-memory を作った話（アーキテクチャ解説）",
+      "url": "https://qiita.com/nogataka/items/b044885156acf5370b06",
+      "tags": [
+        "SQLite",
+        "TypeScript",
+        "AI",
+        "MCP",
+        "Claude"
+      ],
+      "likes": 7,
+      "published_at": "2026-06-01",
+      "source": "Qiita"
+    },
+    {
+      "title": "【毎日更新】Claude Code向けスキル・MCP・関連ツール人気ランキングTOP100をGitHubスターで自動集計",
+      "url": "https://qiita.com/TakanobuSano/items/1d98dd5fb49ce99bd288",
+      "tags": [
+        "Python",
+        "GitHub",
+        "MCP",
+        "GitHubActions",
+        "ClaudeCode"
+      ],
+      "likes": 2,
+      "published_at": "2026-05-31",
+      "source": "Qiita"
+    },
+    {
+      "title": "Moonshot AI Kimi K2.6とは──5日間連続自律と300エージェント並列を実現する1兆MoE",
+      "url": "https://qiita.com/Yushi88/items/5a02c8ccc8c01eea70b7",
+      "tags": [
+        "LLM",
+        "MoE",
+        "AIエージェント",
+        "Moonshot",
+        "最新テック活用事例"
+      ],
+      "likes": 0,
+      "published_at": "2026-05-30",
+      "source": "Qiita"
+    },
+    {
+      "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
+      "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
+      "tags": [],
+      "likes": 0,
+      "published_at": "Wed, 09 De",
+      "source": "Zenn"
+    },
+    {
+      "title": "招待メールに、なぜ大阪の話が？ローカルAIとクラウドAIの「AI-Team」は気づくか",
+      "url": "https://zenn.dev/onepiece/articles/e4d9405556825a",
+      "tags": [],
+      "likes": 0,
+      "published_at": "Tue, 08 De",
+      "source": "Zenn"
+    },
+    {
+      "title": "Ruby 4 でメモリが増え続けて一度戻したけど、4.0.10 で上げ直せた話",
+      "url": "https://zenn.dev/rentio/articles/ruby4-memory-take-two",
+      "tags": [],
+      "likes": 0,
+      "published_at": "Tue, 08 De",
+      "source": "Zenn"
+    },
+    {
+      "title": "【Vue Fes Japan 2026】AI時代のソフトウェア開発について考えさせられたカンファレンス参加レポート",
+      "url": "https://zenn.dev/kakkokari_gtyih/articles/838cf8290e762d",
+      "tags": [],
+      "likes": 0,
+      "published_at": "Tue, 08 De",
+      "source": "Zenn"
+    },
+    {
+      "title": "AI開発時代に「モバイルエンジニア」という職種は本当に不要なのか？",
+      "url": "https://zenn.dev/trustdock/articles/625fb31b1cf4df",
+      "tags": [],
+      "likes": 0,
+      "published_at": "Tue, 08 De",
+      "source": "Zenn"
+    },
+    {
+      "title": "ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み",
+      "url": "https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1",
+      "tags": [],
+      "likes": 0,
+      "published_at": "Tue, 08 De",
+      "source": "Zenn"
+    },
+    {
+      "title": "僕の考える最強の競馬AI",
+      "url": "https://zenn.dev/ageonsen/articles/15417dfc88eaa5",
+      "tags": [],
+      "likes": 0,
+      "published_at": "Mon, 07 De",
+      "source": "Zenn"
+    },
+    {
+      "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
+      "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
+      "tags": [],
+      "likes": 0,
+      "published_at": "Mon, 07 De",
+      "source": "Zenn"
+    },
+    {
+      "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
+      "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
+      "tags": [],
+      "likes": 0,
+      "published_at": "Mon, 07 De",
+      "source": "Zenn"
+    },
+    {
+      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+      "tags": [],
+      "likes": 0,
+      "published_at": "Mon, 07 De",
+      "source": "Zenn"
+    },
+    {
+      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
+      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+      "tags": [],
+      "likes": 0,
+      "published_at": "Fri, 04 De",
+      "source": "Zenn"
+    }
+  ]
+}
